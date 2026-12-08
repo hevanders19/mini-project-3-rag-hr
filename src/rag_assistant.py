@@ -11,9 +11,20 @@ client = OpenAI(
 )
 MODEL_NAME = "openai/gpt-4o-mini"
 
-def ask_hr(question: str) -> str:
+def ask_hr(question: str, debug: bool = True) -> str:
     # Step A: Retrieval — cari 2 pasal paling relevan
     chunks = retrieve_top_k(question, k=2)
+
+    # --- TAMBAHAN FITUR CEK / DEBUG OUTPUT RETRIEVAL ---
+    if debug:
+        print("\n[DEBUG - TOP-K RETRIEVED CHUNKS]")
+        for i, c in enumerate(chunks, start=1):
+            skor = c.get("score", c.get("similarity", "-"))
+            cuplikan = c["text"].replace("\n", " ")[:80]
+            print(f"  {i}. {c['pasal']} (Skor: {skor}) -> {cuplikan}...")
+        print("-" * 50)
+    # ---------------------------------------------------
+
     context = "\n\n".join(
         [f"[{c['pasal']}]\n{c['text']}" for c in chunks]
     )

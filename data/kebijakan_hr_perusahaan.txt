@@ -1,0 +1,35 @@
+[PASAL 1: JAM KERJA & SISTEM KERJA HYBRID (WFO/WFH)]
+1.1 Jam kerja reguler karyawan PT Nusantara Digital adalah hari Senin hingga Jumat, pukul 09.00 sampai 18.00 WIB, dengan waktu istirahat pukul 12.00 sampai 13.00 WIB.
+1.2 Perusahaan menerapkan sistem kerja hybrid dengan komposisi wajib hadir di kantor (WFO) minimal 3 hari dalam seminggu (Selasa, Rabu, Kamis) dan dapat bekerja dari rumah (WFH) pada hari Senin dan Jumat.
+1.3 Karyawan yang bekerja WFH wajib selalu aktif di aplikasi komunikasi kantor (Slack) selama jam kerja serta menyalakan kamera saat rapat daring berlangsung.
+
+[PASAL 2: CUTI TAHUNAN & CUTI SAKIT]
+2.1 Setiap karyawan tetap yang telah melewati masa percobaan (probation) selama 3 bulan berhak mendapatkan 12 hari kerja cuti tahunan per tahun kalender.
+2.2 Pengajuan cuti tahunan wajib diajukan melalui portal HRIS minimal 5 hari kerja sebelum tanggal mulai cuti dengan persetujuan atasan langsung.
+2.3 Sisa cuti tahunan yang tidak terpakai hingga akhir tahun hanya dapat dibawa ke tahun berikutnya (carry over) maksimal sebanyak 4 hari dan wajib dihabiskan sebelum tanggal 31 Maret tahun berikutnya.
+2.4 Karyawan yang tidak masuk karena sakit selama 1 hari cukup melapor kepada atasan langsung sebelum pukul 09.30 WIB. Jika sakit berlangsung selama 2 hari berturut-turut atau lebih, karyawan wajib melampirkan surat keterangan dokter resmi saat mengajukan cuti sakit di HRIS.
+
+[PASAL 3: CUTI KHUSUS (MENIKAH, MELAHIRKAN, DAN DUKA)]
+3.1 Perusahaan memberikan cuti khusus berbayar di luar kuota cuti tahunan untuk keperluan berikut:
+- Pernikahan karyawan sendiri: 3 hari kerja.
+- Pernikahan anak karyawan: 2 hari kerja.
+- Karyawan perempuan melahirkan: 3 bulan kalender (1,5 bulan sebelum dan 1,5 bulan sesudah melahirkan).
+- Karyawan laki-laki mendampingi istri melahirkan atau keguguran: 2 hari kerja.
+- Anggota keluarga inti meninggal dunia (suami/istri, anak, orang tua, atau mertua): 2 hari kerja.
+
+[PASAL 4: KLAIM REIMBURSEMENT PERJALANAN DINAS]
+4.1 Karyawan yang ditugaskan melakukan perjalanan dinas ke luar kota berhak mendapatkan penggantian biaya (reimbursement) transportasi, akomodasi hotel, dan uang makan harian.
+4.2 Batas maksimal biaya hotel untuk perjalanan dinas dalam negeri adalah Rp750.000 per malam untuk level Staff/Senior Staff dan Rp1.200.000 per malam untuk level Manager ke atas.
+4.3 Uang makan harian perjalanan dinas ditetapkan sebesar Rp150.000 per hari tanpa perlu melampirkan struk makan, sedangkan biaya transportasi (tiket pesawat kelas ekonomi, kereta api, atau taksi bandara) wajib melampirkan bukti pembayaran asli.
+4.4 Pengajuan klaim reimbursement perjalanan dinas wajib diunggah ke portal HRIS maksimal 7 hari kerja setelah perjalanan dinas selesai. Klaim yang melewati batas waktu tersebut tidak dapat diproses.
+
+[PASAL 5: TUNJANGAN KESEHATAN & KACAMATA]
+5.1 Seluruh karyawan tetap beserta 1 pasangan sah dan maksimal 2 anak tercakup dalam asuransi kesehatan rawat inap dan rawat jalan dari perusahaan.
+5.2 Perusahaan memberikan tunjangan pembelian kacamata atau lensa kontak khusus bagi karyawan tetap dengan masa kerja minimal 1 tahun.
+5.3 Plafon maksimal klaim kacamata adalah Rp1.500.000 untuk bingkai (frame) dan lensa sekaligus, yang dapat diklaim 1 kali setiap 2 tahun kalender dengan melampirkan resep dokter mata serta kuitansi resmi optik.
+
+[PASAL 6: ATURAN PENGGUNAAN ASET KANTOR (LAPTOP & SOFTWARE)]
+6.1 Setiap karyawan diberikan 1 unit laptop kerja milik perusahaan untuk mendukung operasional pekerjaan sehari-hari.
+6.2 Karyawan dilarang keras menginstal perangkat lunak bajakan (pirated software), aplikasi VPN tidak resmi, maupun gim pada laptop kantor.
+6.3 Instalasi perangkat lunak tambahan di luar daftar aplikasi standar perusahaan wajib mendapatkan izin tertulis terlebih dahulu dari tim IT Security melalui tiket layanan IT Helpdesk.
+6.4 Apabila laptop kantor hilang atau rusak akibat kelalaian pribadi di luar jam kerja, karyawan dikenakan denda penggantian sebesar 30% dari nilai buku perangkat tersebut.
